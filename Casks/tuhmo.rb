@@ -1,6 +1,6 @@
 cask "tuhmo" do
-  version "0.1.7"
-  sha256 "90d274aab3270fe9f3b75933de7e7ad8001338c7bb5cd9df37d7c1a543417046"
+  version "0.1.8"
+  sha256 "89fe0a18c64d71e48d65b31573aa46deeac2d09fc2bf83351e76f2641480d797"
 
   url "https://download.tuhmo.com/releases/#{version}/Tuhmo-#{version}-mac.dmg"
   name "Tuhmo"
